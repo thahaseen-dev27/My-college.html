@@ -1,0 +1,2803 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>SWAMY VIVEKANANDA DEGREE & PG COLLEGE</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f8ff;
+    color:#222;
+    overflow-x:hidden;
+}
+
+section{
+    scroll-margin-top:90px;
+}
+
+header{
+    background:linear-gradient(
+        90deg,
+        #001f3f,
+        #0059b3,
+        #0077cc
+    );
+
+    color:white;
+    padding:15px 6%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    box-shadow:0 4px 20px rgba(0,0,0,.25);
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+    white-space:nowrap;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    padding:10px 15px;
+    border-radius:25px;
+    transition:.3s;
+}
+
+nav a:hover{
+    background:#ffd700;
+    color:#002244;
+    transform:translateY(-3px);
+}
+
+.hero{
+    min-height:90vh;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(0,31,63,.35),
+            rgba(0,119,204,.25),
+            rgba(240,210,255,.20)
+        ),
+        url("college.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+    color:white;
+
+    position:relative;
+    overflow:hidden;
+}
+
+.hero-content{
+    max-width:1000px;
+    animation:heroShow 1.5s ease;
+}
+
+.hero-content h1{
+    font-size:50px;
+    margin-bottom:20px;
+    text-shadow:2px 4px 10px black;
+}
+
+.hero-content p{
+    font-size:22px;
+    margin-bottom:30px;
+}
+
+.hero-line{
+    width:100px;
+    height:4px;
+    background:#ffd700;
+    margin:0 auto 25px;
+    border-radius:10px;
+}
+
+.btn{
+    display:inline-block;
+
+    background:#ffd700;
+    color:#222;
+
+    padding:15px 35px;
+    border-radius:30px;
+
+    text-decoration:none;
+    font-weight:bold;
+
+    box-shadow:0 5px 18px rgba(0,0,0,.35);
+
+    transition:.4s;
+}
+
+.btn:hover{
+    background:white;
+    transform:scale(1.08);
+}
+
+@keyframes heroShow{
+
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+.section-title{
+    text-align:center;
+    color:#003366;
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+.section-title span{
+    color:#0077cc;
+}
+
+.about{
+    padding:85px 8%;
+    text-align:center;
+    background:white;
+}
+
+.about > p{
+    max-width:950px;
+    margin:auto;
+
+    font-size:18px;
+    line-height:1.9;
+}
+
+.about-box{
+    max-width:1100px;
+    margin:45px auto 0;
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+}
+
+.about-item{
+    padding:30px 20px;
+    border-radius:18px;
+
+    background:#f4f8ff;
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,.10);
+
+    transition:.4s;
+}
+
+.about-item:hover{
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 15px 30px rgba(0,0,0,.18);
+}
+
+.about-item h3{
+    color:#0059b3;
+    margin-bottom:12px;
+}
+
+.why-us{
+    padding:85px 6%;
+    background:#f4f8ff;
+    text-align:center;
+}
+
+.why-container{
+    max-width:1200px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+}
+
+.why-card{
+    background:white;
+
+    padding:32px 20px;
+
+    min-height:200px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,.13);
+
+    transition:.5s;
+}
+
+.why-card:hover{
+    background:#0066cc;
+    color:white;
+
+    transform:
+    translateY(-12px)
+    scale(1.03);
+}
+
+.why-card h3{
+    color:#0059b3;
+    margin-bottom:15px;
+}
+
+.why-card:hover h3{
+    color:#ffd700;
+}
+
+.why-card p{
+    line-height:1.7;
+}
+
+.principal{
+    padding:85px 6%;
+    background:#eaf3ff;
+}
+
+.principal-box{
+
+    max-width:1050px;
+    margin:auto;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    gap:55px;
+
+    flex-wrap:wrap;
+}
+
+.principal-box img{
+
+    width:230px;
+    height:230px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:7px solid white;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.25);
+
+    animation:
+    floating 3s ease-in-out infinite;
+}
+
+.principal-box div{
+    max-width:620px;
+}
+
+.principal-box h3{
+
+    color:#0059b3;
+
+    font-size:28px;
+
+    margin-bottom:15px;
+}
+
+.principal-box p{
+
+    font-size:18px;
+
+    line-height:1.9;
+}
+
+@keyframes floating{
+
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+
+}
+
+.ao-section{
+
+    padding:85px 6%;
+
+    background:
+    linear-gradient(
+        135deg,
+        #eaf4ff,
+        #d8eaff
+    );
+}
+
+.ao-box{
+
+    max-width:1050px;
+    margin:auto;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    gap:55px;
+
+    flex-wrap:wrap;
+}
+
+.ao-box img{
+
+    width:230px;
+    height:230px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:7px solid white;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.25);
+
+    animation:
+    floating 3s ease-in-out infinite;
+}
+
+.ao-content{
+    max-width:620px;
+}
+
+.ao-content h3{
+
+    color:#0059b3;
+
+    font-size:28px;
+
+    margin-bottom:15px;
+}
+
+.ao-content h4{
+
+    color:#0077cc;
+
+    font-size:20px;
+
+    margin-bottom:15px;
+}
+
+.ao-content p{
+
+    font-size:18px;
+
+    line-height:1.9;
+}
+
+.courses{
+
+    padding:85px 6%;
+
+    background:white;
+}
+
+.course-tools{
+
+    max-width:700px;
+
+    margin:0 auto 40px;
+
+    display:flex;
+
+    gap:12px;
+}
+
+.course-tools input{
+    margin:0;
+}
+
+.course-box{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:25px;
+}
+
+.card{
+
+    background:#f8fbff;
+
+    border-radius:20px;
+
+    padding:32px 22px;
+
+    min-height:290px;
+
+    text-align:center;
+
+    box-shadow:
+    0 8px 22px rgba(0,0,0,.12);
+
+    border-top:5px solid #0066cc;
+
+    transition:.5s;
+}
+
+.card:hover{
+
+    transform:
+    translateY(-12px)
+    scale(1.03);
+
+    background:white;
+
+    box-shadow:
+    0 18px 35px rgba(0,0,0,.20);
+}
+
+.course-icon{
+
+    font-size:45px;
+
+    margin-bottom:15px;
+}
+
+.card h3{
+
+    color:#0059b3;
+
+    font-size:27px;
+
+    margin-bottom:15px;
+}
+
+.card p{
+    line-height:1.7;
+}
+
+.card button{
+    margin-top:20px;
+}
+
+.facilities{
+
+    padding:85px 6%;
+
+    background:#f4f8ff;
+}
+
+.facility-box{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:25px;
+}
+
+.facility{
+
+    background:white;
+
+    text-align:center;
+
+    padding:32px 20px;
+
+    min-height:190px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 7px 18px rgba(0,0,0,.12);
+
+    transition:.5s;
+}
+
+.facility-icon{
+
+    font-size:42px;
+
+    margin-bottom:15px;
+}
+
+.facility h3{
+
+    color:#0059b3;
+
+    margin-bottom:15px;
+}
+
+.facility p{
+    line-height:1.6;
+}
+
+.facility:hover{
+
+    background:#0066cc;
+
+    color:white;
+
+    transform:
+    scale(1.05)
+    translateY(-8px);
+}
+
+.facility:hover h3{
+    color:#ffd700;
+}
+
+.stats{
+
+    background:
+    linear-gradient(
+        90deg,
+        #001f3f,
+        #0059b3,
+        #0077cc
+    );
+
+    color:white;
+
+    padding:70px 6%;
+}
+
+.stat-box{
+
+    max-width:1100px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:30px;
+}
+
+.stat{
+
+    text-align:center;
+
+    padding:20px;
+
+    border-right:
+    1px solid
+    rgba(255,255,255,.3);
+}
+
+.stat:last-child{
+    border-right:none;
+}
+
+.stat h1{
+
+    font-size:48px;
+
+    color:#ffd700;
+
+    margin-bottom:8px;
+}
+
+.stat p{
+    font-size:18px;
+}
+
+.admission{
+
+    padding:85px 6%;
+
+    text-align:center;
+
+    background:white;
+}
+
+.admission > p{
+
+    font-size:18px;
+
+    margin-bottom:35px;
+}
+
+.admission-box{
+
+    max-width:650px;
+
+    margin:auto;
+
+    background:#f4f8ff;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.13);
+}
+
+input,
+textarea,
+select{
+
+    width:100%;
+
+    padding:15px;
+
+    margin:8px 0;
+
+    border:1px solid #ccc;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    outline:none;
+
+    transition:.3s;
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+
+    border-color:#0059b3;
+
+    box-shadow:
+    0 0 8px
+    rgba(0,89,179,.3);
+}
+
+button{
+
+    background:#003366;
+
+    color:white;
+
+    border:none;
+
+    padding:14px 35px;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    transition:.3s;
+}
+
+button:hover{
+
+    background:#0066cc;
+
+    transform:scale(1.05);
+}
+
+.contact{
+
+    padding:85px 6%;
+
+    text-align:center;
+
+    background:#eaf3ff;
+}
+
+.contact-box{
+
+    max-width:700px;
+
+    margin:auto;
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 8px 22px rgba(0,0,0,.13);
+}
+
+footer{
+
+    background:#001a33;
+
+    color:white;
+
+    text-align:center;
+
+    padding:25px;
+}
+
+footer p{
+    line-height:1.7;
+}
+
+.footer-title{
+
+    color:#ffd700;
+
+    font-weight:bold;
+}
+
+.modal{
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+    rgba(0,0,0,.65);
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    padding:20px;
+
+    opacity:0;
+    visibility:hidden;
+
+    transition:.3s;
+
+    z-index:2000;
+}
+
+.modal.active{
+
+    opacity:1;
+
+    visibility:visible;
+}
+
+.modal-box{
+
+    width:100%;
+
+    max-width:550px;
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:25px;
+
+    position:relative;
+
+    transform:
+    translateY(40px)
+    scale(.95);
+
+    transition:.3s;
+}
+
+.modal.active .modal-box{
+
+    transform:
+    translateY(0)
+    scale(1);
+}
+
+.modal-close{
+
+    position:absolute;
+
+    top:12px;
+    right:18px;
+
+    background:none;
+
+    color:#333;
+
+    font-size:30px;
+
+    padding:0;
+}
+
+.modal-close:hover{
+
+    background:none;
+
+    transform:none;
+}
+
+.modal-box h2{
+
+    color:#0059b3;
+
+    margin-bottom:15px;
+}
+
+.modal-box p{
+    line-height:1.8;
+}
+
+.success-message{
+
+    display:none;
+
+    margin-top:20px;
+
+    padding:18px;
+
+    border-radius:12px;
+
+    font-weight:bold;
+}
+
+.success-message.show{
+
+    display:block;
+
+    animation:
+    successShow .5s ease;
+}
+
+@keyframes successShow{
+
+    from{
+
+        opacity:0;
+
+        transform:
+        translateY(10px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+        translateY(0);
+    }
+
+}
+
+.theme-btn{
+
+    background:#ffd700;
+
+    color:#222;
+
+    padding:8px 14px;
+
+    border-radius:20px;
+
+    font-size:14px;
+}
+
+body.dark{
+
+    background:#101820;
+
+    color:#eee;
+}
+
+body.dark .about{
+
+    background:#182530;
+
+    color:#eee;
+}
+
+body.dark .about-item{
+
+    background:#203442;
+
+    color:#eee;
+}
+
+body.dark .about-item h3{
+
+    color:#66b3ff;
+}
+
+body.dark .why-us{
+
+    background:#101820;
+
+}
+
+body.dark .why-card{
+
+    background:#182530;
+
+    color:#eee;
+}
+
+body.dark .why-card h3{
+
+    color:#66b3ff;
+}
+
+body.dark .principal{
+
+    background:#16232f;
+
+    color:#eee;
+}
+
+body.dark .principal-box h3{
+
+    color:#66b3ff;
+}
+
+body.dark .ao-section{
+
+    background:
+    linear-gradient(
+        135deg,
+        #16232f,
+        #1d3447
+    );
+
+    color:#eeeeee;
+}
+
+body.dark .ao-section .section-title{
+
+    color:white;
+}
+
+body.dark .ao-section .section-title span{
+
+    color:#66b3ff;
+}
+
+body.dark .ao-content h3{
+
+    color:#66b3ff;
+}
+
+body.dark .ao-content h4{
+
+    color:#ffd700;
+}
+
+body.dark .ao-content p{
+
+    color:#eeeeee;
+}
+
+body.dark .courses{
+
+    background:#101820;
+
+    color:#eee;
+}
+
+body.dark .card{
+
+    background:#182530;
+
+    color:#eee;
+}
+
+body.dark .card h3{
+
+    color:#66b3ff;
+}
+
+body.dark .card:hover{
+
+    background:#203442;
+}
+
+body.dark .facilities{
+
+    background:#101820;
+}
+
+body.dark .facility{
+
+    background:#182530;
+
+    color:#eee;
+}
+
+body.dark .facility h3{
+
+    color:#66b3ff;
+}
+
+body.dark .admission{
+
+    background:#101820;
+
+    color:#eee;
+}
+
+body.dark .admission-box{
+
+    background:#182530;
+}
+
+body.dark .contact{
+
+    background:#16232f;
+
+    color:#eee;
+}
+
+body.dark .contact-box{
+
+    background:#182530;
+}
+
+body.dark input,
+body.dark textarea,
+body.dark select{
+
+    background:#101820;
+
+    color:white;
+
+    border-color:#555;
+}
+
+body.dark .modal-box{
+
+    background:#182530;
+
+    color:white;
+}
+
+body.dark .modal-box h2{
+
+    color:#66b3ff;
+}
+
+body.dark .modal-close{
+
+    color:white;
+}
+
+@media(max-width:1100px){
+
+    .logo{
+        font-size:20px;
+    }
+
+    .why-container,
+    .facility-box{
+
+        grid-template-columns:
+        repeat(2,1fr);
+    }
+
+    .course-box{
+
+        grid-template-columns:
+        repeat(2,1fr);
+    }
+
+}
+
+
+@media(max-width:768px){
+
+    header{
+
+        flex-direction:column;
+
+        gap:15px;
+
+        text-align:center;
+    }
+
+    .logo{
+
+        white-space:normal;
+
+        font-size:20px;
+    }
+
+    nav ul{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+        gap:5px;
+    }
+
+    nav a{
+
+        padding:8px 11px;
+
+        font-size:14px;
+    }
+
+    .hero{
+
+        min-height:65vh;
+    }
+
+    .hero-content h1{
+
+        font-size:33px;
+    }
+
+    .hero-content p{
+
+        font-size:18px;
+    }
+
+    .about-box,
+    .why-container,
+    .course-box,
+    .facility-box{
+
+        grid-template-columns:1fr;
+    }
+
+    .principal-box,
+    .ao-box{
+
+        flex-direction:column;
+
+        text-align:center;
+    }
+
+    .principal-box img,
+    .ao-box img{
+
+        width:190px;
+
+        height:190px;
+    }
+
+    .stat-box{
+
+        grid-template-columns:
+        repeat(2,1fr);
+    }
+
+    .stat{
+
+        border-right:none;
+
+        border-bottom:
+        1px solid
+        rgba(255,255,255,.25);
+    }
+
+    .section-title{
+
+        font-size:32px;
+    }
+
+    .course-tools{
+
+        flex-direction:column;
+    }
+
+}
+
+
+@media(max-width:450px){
+
+    .hero-content h1{
+
+        font-size:27px;
+    }
+
+    .hero-content p{
+
+        font-size:16px;
+    }
+
+    .stat-box{
+
+        grid-template-columns:1fr;
+    }
+
+    .admission-box,
+    .contact-box{
+
+        padding:25px 18px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+<header>
+
+<div class="logo">
+
+🎓 SWAMY VIVEKANANDA DEGREE & PG COLLEGE
+
+</div>
+
+
+<nav>
+
+<ul>
+
+<li>
+<a href="#home">Home</a>
+</li>
+
+<li>
+<a href="#about">About</a>
+</li>
+
+<li>
+<a href="#courses">Courses</a>
+</li>
+
+<li>
+<a href="#facilities">Facilities</a>
+</li>
+
+<li>
+<a href="#contact">Contact</a>
+</li>
+
+<li>
+
+<button
+class="theme-btn"
+id="themeBtn">
+
+🌙 Theme
+
+</button>
+
+</li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section
+class="hero"
+id="home">
+
+<div class="hero-content">
+
+<div class="hero-line"></div>
+
+<h1>
+
+WELCOME TO
+SWAMY VIVEKANANDA
+DEGREE & PG COLLEGE
+
+</h1>
+
+<p>
+
+Empowering Students Through
+Quality Education, Innovation and Excellence.
+
+</p>
+
+<a
+href="#courses"
+class="btn">
+
+Explore Courses
+
+</a>
+
+</div>
+
+</section>
+
+<section
+class="about"
+id="about">
+
+<h2 class="section-title">
+
+About <span>Our College</span>
+
+</h2>
+
+<p>
+
+SWAMY VIVEKANANDA DEGREE & PG College is committed to
+providing quality education, modern classrooms,
+experienced faculty, digital learning facilities,
+and career-oriented programs that prepare students
+for successful futures.
+
+Our mission is to inspire excellence, creativity,
+leadership, discipline and lifelong learning.
+
+</p>
+
+
+<div class="about-box">
+
+
+<div class="about-item">
+
+<h3>
+🎓 Quality Education
+</h3>
+
+<p>
+Focused learning with academic excellence.
+</p>
+
+</div>
+
+
+<div class="about-item">
+
+<h3>
+💡 Innovation
+</h3>
+
+<p>
+Encouraging creativity and modern technology.
+</p>
+
+</div>
+
+
+<div class="about-item">
+
+<h3>
+🚀 Career Growth
+</h3>
+
+<p>
+Preparing students for future opportunities.
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+<section class="why-us">
+
+<h2 class="section-title">
+
+Why <span>Choose Us?</span>
+
+</h2>
+
+
+<div class="why-container">
+
+
+<div class="why-card">
+
+<h3>
+👨‍🏫 Expert Faculty
+</h3>
+
+<p>
+
+Experienced lecturers provide quality education
+with practical knowledge and guidance.
+
+</p>
+
+</div>
+
+
+<div class="why-card">
+
+<h3>
+💻 Smart Computer Labs
+</h3>
+
+<p>
+
+Modern laboratories for practical and
+hands-on learning.
+
+</p>
+
+</div>
+
+
+<div class="why-card">
+
+<h3>
+📚 Digital Library
+</h3>
+
+<p>
+
+Books, journals and digital learning resources
+for students.
+
+</p>
+
+</div>
+
+
+<div class="why-card">
+
+<h3>
+🏆 Placement Support
+</h3>
+
+<p>
+
+Career guidance, internships and placement
+assistance for students.
+
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+<section class="principal">
+
+<h2 class="section-title">
+
+Principal's <span>Message</span>
+
+</h2>
+
+
+<div class="principal-box">
+
+<img
+src="principal.jpg"
+alt="Principal"
+>
+
+
+<div>
+
+<h3>
+Sri T. Ramalingappa
+</h3>
+
+<p>
+
+Welcome to Swamy Vivekananda Degree & College.
+
+Our mission is to provide quality education,
+develop leadership skills and prepare students
+for successful careers through innovation,
+discipline and excellence.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="ao-section">
+
+<h2 class="section-title">
+
+Administrative
+<span>Officer Message</span>
+
+</h2>
+
+
+<div class="ao-box">
+
+<img
+src="ao.jpg"
+alt="Sri V. Narendra Gowd"
+>
+
+
+<div class="ao-content">
+
+<h3>
+Sri V. Narendra Gowd
+</h3>
+
+<h4>
+Administrative Officer (A.O.)
+</h4>
+
+<p>
+
+Welcome to Swamy Vivekananda Degree & PG College.
+
+Our aim is to create a supportive and disciplined
+academic environment where every student can
+develop knowledge, skills and confidence.
+
+We encourage students to make use of the
+facilities available in the college and actively
+participate in academic and co-curricular activities
+for their overall development.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section
+class="courses"
+id="courses">
+
+<h2 class="section-title">
+
+Our <span>Courses</span>
+
+</h2>
+
+
+<div class="course-tools">
+
+<input
+type="text"
+id="courseSearch"
+placeholder="🔍 Search course..."
+>
+
+</div>
+
+
+<div
+class="course-box"
+id="courseBox">
+
+</div>
+
+</section>
+
+<section
+class="facilities"
+id="facilities">
+
+<h2 class="section-title">
+
+Our <span>Facilities</span>
+
+</h2>
+
+
+<div class="facility-box">
+
+
+<div class="facility">
+
+<div class="facility-icon">
+📚
+</div>
+
+<h3>
+Library
+</h3>
+
+<p>
+Books and digital resources for effective learning.
+</p>
+
+</div>
+
+
+<div class="facility">
+
+<div class="facility-icon">
+💻
+</div>
+
+<h3>
+Computer Lab
+</h3>
+
+<p>
+Modern computers for practical education.
+</p>
+
+</div>
+
+
+<div class="facility">
+
+<div class="facility-icon">
+📚
+</div>
+
+<h3>
+Library
+</h3>
+
+<p>
+Books and digital resources for effective learning.
+</p>
+
+</div>
+
+
+<div class="facility">
+
+<div class="facility-icon">
+💻
+</div>
+
+<h3>
+Computer Lab
+</h3>
+
+<p>
+Modern computers for practical education.
+</p>
+
+</div>
+
+
+<div class="facility">
+
+<div class="facility-icon">
+🏀
+</div>
+
+<h3>
+Sports
+</h3>
+
+<p>
+Indoor and outdoor sports facilities.
+</p>
+
+</div>
+
+
+<div class="facility">
+
+<div class="facility-icon">
+🚌
+</div>
+
+<h3>
+Transport
+</h3>
+
+<p>
+Safe transportation facilities for students.
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div
+class="stat-box"
+id="statBox">
+
+</div>
+
+</section>
+
+<section class="admission">
+
+<h2 class="section-title">
+
+Admissions <span>Open 2026</span>
+
+</h2>
+
+<p>
+
+Join VIVEKANANDA Degree and PG College
+and build a successful career with quality education.
+
+</p>
+
+
+<div class="admission-box">
+
+
+<form id="admissionForm">
+
+
+<input
+type="text"
+id="studentName"
+placeholder="Enter Your Name"
+>
+
+
+<input
+type="email"
+id="studentEmail"
+placeholder="Enter Your Email"
+>
+
+
+<input
+type="tel"
+id="studentMobile"
+placeholder="Enter Mobile Number"
+>
+
+
+<select id="course">
+
+<option value="">
+Select Course
+</option>
+
+<option value="BCA">
+BCA
+</option>
+
+<option value="BBA">
+BBA
+</option>
+
+<option value="B.Com">
+B.Com
+</option>
+
+<option value="BA">
+BA
+</option>
+
+</select>
+
+
+<button type="submit">
+
+Apply Now
+
+</button>
+
+
+</form>
+
+
+<div
+class="success-message"
+id="admissionSuccess">
+
+</div>
+
+
+</div>
+
+</section>
+
+<section
+class="contact"
+id="contact">
+
+<h2 class="section-title">
+
+Contact <span>Us</span>
+
+</h2>
+
+
+<div class="contact-box">
+
+
+<form id="contactForm">
+
+
+<input
+type="text"
+id="contactName"
+placeholder="Your Name"
+>
+
+
+<input
+type="email"
+id="contactEmail"
+placeholder="Your Email"
+>
+
+
+<textarea
+id="message"
+rows="6"
+placeholder="Your Message">
+</textarea>
+
+
+<button type="submit">
+
+Send Message
+
+</button>
+
+
+</form>
+
+
+<div
+class="success-message"
+id="contactSuccess">
+
+</div>
+
+
+</div>
+
+</section>
+
+<footer>
+
+<p class="footer-title">
+
+🎓 VIVEKANANDA DEGREE AND PG COLLEGE
+
+</p>
+
+<p>
+© 2026 VIVEKANANDA DEGREE COLLEGE
+</p>
+
+<p>
+Designed by Thahaseen Shaik
+</p>
+
+</footer>
+
+<div
+class="modal"
+id="courseModal">
+
+<div class="modal-box">
+
+
+<button
+class="modal-close"
+id="modalClose">
+
+×
+
+</button>
+
+
+<h2 id="modalTitle">
+Course
+</h2>
+
+
+<p id="modalDescription">
+Course details
+</p>
+
+
+</div>
+
+</div>
+
+
+<script>
+
+const courses = [
+
+    {
+        name:"BCA",
+        icon:"💻",
+        description:
+        "Bachelor of Computer Applications.",
+        focus:
+        "Programming, Web Development, Database, Python, Java and Software Development."
+    },
+
+    {
+        name:"BBA",
+        icon:"📊",
+        description:
+        "Bachelor of Business Administration.",
+        focus:
+        "Management, Business, Leadership and Entrepreneurship."
+    },
+
+    {
+        name:"B.Com",
+        icon:"💰",
+        description:
+        "Bachelor of Commerce.",
+        focus:
+        "Accounting, Finance, Banking, Taxation and Business Analytics."
+    },
+
+    {
+        name:"BA",
+        icon:"📖",
+        description:
+        "Bachelor of Arts.",
+        focus:
+        "Humanities, Social Sciences, Communication and General Studies."
+    }
+
+];
+
+const statistics = [
+
+    {
+        value:"5000+",
+        label:"Students"
+    },
+
+    {
+        value:"150+",
+        label:"Faculty"
+    },
+
+    {
+        value:"30+",
+        label:"Courses"
+    },
+
+    {
+        value:"98%",
+        label:"Placement Support"
+    }
+
+];
+
+const courseBox =
+document.querySelector("#courseBox");
+
+const courseSearch =
+document.querySelector("#courseSearch");
+
+const courseModal =
+document.querySelector("#courseModal");
+
+const modalTitle =
+document.querySelector("#modalTitle");
+
+const modalDescription =
+document.querySelector("#modalDescription");
+
+const modalClose =
+document.querySelector("#modalClose");
+
+const admissionForm =
+document.querySelector("#admissionForm");
+
+const contactForm =
+document.querySelector("#contactForm");
+
+const admissionSuccess =
+document.querySelector("#admissionSuccess");
+
+const contactSuccess =
+document.querySelector("#contactSuccess");
+
+const themeBtn =
+document.querySelector("#themeBtn");
+
+const statBox =
+document.querySelector("#statBox");
+
+const renderCourses =
+(courseList = courses) => {
+
+    courseBox.innerHTML =
+
+    courseList
+
+    .map(
+        course => `
+
+        <div class="card">
+
+            <div class="course-icon">
+
+                ${course.icon}
+
+            </div>
+
+            <h3>
+
+                ${course.name}
+
+            </h3>
+
+            <p>
+
+                ${course.description}
+
+            </p>
+
+            <button
+                class="course-details"
+                data-course="${course.name}">
+
+                View Details
+
+            </button>
+
+        </div>
+
+        `
+    )
+
+    .join("");
+
+};
+renderCourses();
+
+courseBox.addEventListener(
+    "click",
+    event => {
+
+        const button =
+        event.target.closest(
+            ".course-details"
+        );
+
+        if(!button) return;
+
+
+        const selectedCourse =
+        courses.find(
+            course =>
+            course.name ===
+            button.dataset.course
+        );
+
+
+        if(selectedCourse){
+
+            openCourseModal(
+                selectedCourse
+            );
+
+        }
+
+    }
+);
+
+const openCourseModal =
+course => {
+
+    modalTitle.textContent =
+    `${course.icon} ${course.name}`;
+
+
+    modalDescription.innerHTML = `
+
+        <strong>
+        ${course.description}
+        </strong>
+
+        <br><br>
+
+        <strong>
+        Focus Areas:
+        </strong>
+
+        <br>
+
+        ${course.focus}
+
+        <br><br>
+
+        <strong>
+        College:
+        </strong>
+
+        <br>
+
+        Swamy Vivekananda
+        Degree & PG College
+
+    `;
+
+
+    courseModal.classList.add(
+        "active"
+    );
+
+};
+
+modalClose.addEventListener(
+    "click",
+    () => {
+
+        courseModal.classList.remove(
+            "active"
+        );
+
+    }
+);
+
+
+courseModal.addEventListener(
+    "click",
+    event => {
+
+        if(
+            event.target ===
+            courseModal
+        ){
+
+            courseModal.classList.remove(
+                "active"
+            );
+
+        }
+
+    }
+);
+
+courseSearch.addEventListener(
+    "input",
+    event => {
+
+        const searchText =
+        event.target.value
+        .trim()
+        .toLowerCase();
+
+
+        const filteredCourses =
+        courses.filter(
+            course =>
+
+            course.name
+            .toLowerCase()
+            .includes(searchText)
+
+        );
+
+
+        renderCourses(
+            filteredCourses
+        );
+
+    }
+);
+
+statistics.forEach(
+    stat => {
+
+        const statElement =
+        document.createElement("div");
+
+
+        statElement.className =
+        "stat";
+
+
+        statElement.innerHTML = `
+
+            <h1>
+                ${stat.value}
+            </h1>
+
+            <p>
+                ${stat.label}
+            </p>
+
+        `;
+
+
+        statBox.appendChild(
+            statElement
+        );
+
+    }
+);
+
+admissionForm.addEventListener(
+    "submit",
+    event => {
+
+        event.preventDefault();
+
+
+        const nameInput =
+        document.querySelector(
+            "#studentName"
+        );
+
+
+        const {
+            value:name
+        } = nameInput;
+
+
+        const email =
+        document.querySelector(
+            "#studentEmail"
+        )
+        .value
+        .trim();
+
+
+        const mobile =
+        document.querySelector(
+            "#studentMobile"
+        )
+        .value
+        .trim();
+
+
+        const course =
+        document.querySelector(
+            "#course"
+        )
+        .value;
+
+
+        const studentName =
+        name.trim();
+
+
+        if(
+            !studentName ||
+            !email ||
+            !mobile ||
+            !course
+        ){
+
+            showMessage(
+                admissionSuccess,
+
+                "⚠️ Please fill all details.",
+
+                false
+            );
+
+            return;
+
+        }
+
+        if(
+            !/^[0-9]{10}$/.test(
+                mobile
+            )
+        ){
+
+            showMessage(
+
+                admissionSuccess,
+
+                "⚠️ Please enter a valid 10-digit mobile number.",
+
+                false
+            );
+
+            return;
+
+        }
+
+        const application = {
+
+            name:studentName,
+
+            email,
+
+            mobile,
+
+            course,
+
+            college:
+            "Swamy Vivekananda Degree & PG College",
+
+            date:
+            new Date()
+            .toLocaleDateString()
+
+        };
+
+        localStorage.setItem(
+
+            "collegeApplication",
+
+            JSON.stringify(
+                application
+            )
+
+        );
+
+
+        showMessage(
+
+            admissionSuccess,
+
+            `
+
+            🎉 Application Submitted Successfully!
+
+            <br><br>
+
+            Thank you,
+            <strong>
+            ${studentName}
+            </strong>.
+
+            <br>
+
+            Course:
+            <strong>
+            ${course}
+            </strong>
+
+            <br><br>
+
+            Your application has been
+            saved successfully.
+
+            `,
+
+            true
+
+        );
+
+
+        admissionForm.reset();
+
+    }
+);
+
+contactForm.addEventListener(
+    "submit",
+    event => {
+
+        event.preventDefault();
+
+
+        const name =
+        document.querySelector(
+            "#contactName"
+        )
+        .value
+        .trim();
+
+
+        const email =
+        document.querySelector(
+            "#contactEmail"
+        )
+        .value
+        .trim();
+
+
+        const message =
+        document.querySelector(
+            "#message"
+        )
+        .value
+        .trim();
+
+
+        if(
+            !name ||
+            !email ||
+            !message
+        ){
+
+            showMessage(
+
+                contactSuccess,
+
+                "⚠️ Please fill all details.",
+
+                false
+
+            );
+
+            return;
+
+        }
+
+
+        const contactData = {
+
+            name,
+
+            email,
+
+            message,
+
+            submittedAt:
+            new Date()
+            .toLocaleString()
+
+        };
+
+
+        localStorage.setItem(
+
+            "contactMessage",
+
+            JSON.stringify(
+                contactData
+            )
+
+        );
+
+
+        showMessage(
+
+            contactSuccess,
+
+            `
+
+            ✅ Message Sent Successfully!
+
+            <br><br>
+
+            Thank you,
+            <strong>
+            ${name}
+            </strong>.
+
+            <br>
+
+            We received your message.
+
+            `,
+
+            true
+
+        );
+
+
+        contactForm.reset();
+
+    }
+);
+
+const showMessage = (
+
+    element,
+
+    message,
+
+    success = true
+
+) => {
+
+    element.innerHTML =
+    message;
+
+
+    element.style.background =
+    success
+    ? "#dff8e8"
+    : "#ffe4e4";
+
+
+    element.style.color =
+    success
+    ? "#126b35"
+    : "#a00000";
+
+
+    element.classList.add(
+        "show"
+    );
+
+};
+
+const savedTheme =
+localStorage.getItem(
+    "collegeTheme"
+);
+
+
+if(
+    savedTheme === "dark"
+){
+
+    document.body.classList.add(
+        "dark"
+    );
+
+    themeBtn.textContent =
+    "☀️ Light";
+
+}
+
+
+themeBtn.addEventListener(
+    "click",
+    () => {
+
+        document.body.classList.toggle(
+            "dark"
+        );
+
+
+        const darkMode =
+        document.body.classList.contains(
+            "dark"
+        );
+
+
+        themeBtn.textContent =
+        darkMode
+        ? "☀️ Light"
+        : "🌙 Theme";
+
+
+        localStorage.setItem(
+
+            "collegeTheme",
+
+            darkMode
+            ? "dark"
+            : "light"
+
+        );
+
+    }
+);
+
+const updatedCourses = [
+    ...courses
+];
+
+
+console.log(
+    "Courses copied:",
+    updatedCourses
+);
+
+const showInformation =
+(...items) => {
+
+    console.log(
+        ...items
+    );
+
+};
+
+
+showInformation(
+    "College Website",
+    "ES6 JavaScript",
+    "Professional Project"
+);
+
+const courseNames =
+new Set(
+
+    courses.map(
+        course =>
+        course.name
+    )
+
+);
+
+
+console.log(
+    "Available Courses:",
+    [...courseNames]
+);
+
+const allCoursesHaveNames =
+courses.every(
+
+    course =>
+    course.name.length > 0
+
+);
+
+
+console.log(
+    "All courses valid:",
+    allCoursesHaveNames
+);
+
+const hasBCA =
+courses.some(
+
+    course =>
+    course.name === "BCA"
+
+);
+
+
+console.log(
+    "BCA Available:",
+    hasBCA
+);
+
+const loadCollegeData =
+() => {
+
+    return new Promise(
+        resolve => {
+
+            setTimeout(
+                () => {
+
+                    resolve(
+                        "College data loaded successfully."
+                    );
+
+                },
+
+                1000
+
+            );
+
+        }
+    );
+
+};
+
+const initializeWebsite =
+async () => {
+
+    try{
+
+        const message =
+        await loadCollegeData();
+
+
+        console.log(
+            message
+        );
+
+    }
+
+    catch(error){
+
+        console.error(
+            "Something went wrong:",
+            error
+        );
+
+    }
+
+};
+
+
+initializeWebsite();
+
+const previousApplication =
+localStorage.getItem(
+    "collegeApplication"
+);
+
+
+if(previousApplication){
+
+    try{
+
+        const data =
+        JSON.parse(
+            previousApplication
+        );
+
+
+        console.log(
+            "Previous Application:",
+            data
+        );
+
+    }
+
+    catch(error){
+
+        console.error(
+            "Unable to read saved application."
+        );
+
+    }
+
+}
+
+document.addEventListener(
+    "keydown",
+    event => {
+
+        if(
+            event.key === "Escape"
+        ){
+
+            courseModal.classList.remove(
+                "active"
+            );
+
+        }
+
+    }
+);
+
+console.log(
+
+`
+🎓 Swamy Vivekananda Degree & PG College
+
+Website initialized successfully.
+
+ES6 JavaScript features enabled.
+`
+
+);
+
+</script>
+
+</body>
+
+</html>
